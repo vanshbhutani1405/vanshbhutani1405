@@ -38,7 +38,7 @@ I build AI systems that ship — not notebooks. Full-stack, production-grade, wi
 <tr>
 <td>
 
-**🤖 Gen AI Intern** &nbsp;|&nbsp; [Resolute AI Software](https://resoluteaisoftware.in/) &nbsp;|&nbsp; `Jun 2026 – Present`
+**🤖 Gen AI Intern** &nbsp;|&nbsp; [Resolute AI Software](https://resoluteaisoftware.in/) &nbsp;|&nbsp; `Jun 2026 – Sept 2026`
 
 Building AI-powered browser automation workflows using **Playwright + LLM integration** to automate complex multi-step web interactions. Developing agentic systems that combine LLM reasoning with real-time browser state for autonomous task execution.
 
